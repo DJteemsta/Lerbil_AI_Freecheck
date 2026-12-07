@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "checked": "2026-12-06",
+  "offers": [
+    {
+      "provider": "google",
+      "rule": { "kind": "listed", "modelsDevProvider": "google", "families": ["gemini-flash", "gemini-flash-lite", "gemma"], "ids": ["gemini-4-hydrogen"] },
+      "requestsPerDay": null,
+      "allowance": "Free daily allowance, no card. Google shows your exact limits in AI Studio.",
+      "terms": ["trains_on_prompts"],
+      "sources": ["https://aistudio.google.com/docs/pricing", "https://aistudio.google.com/docs/rate-limits", "https://aistudio.google.com/docs/terms"]
+    },
+    {
+      "provider": "nvidia",
+      "rule": { "kind": "zero_cost", "modelsDevProvider": "nvidia" },
+      "requestsPerDay": null,
+      "allowance": "Free, no card. Limited per minute rather than per day.",
+      "terms": ["build_and_test_only"],
+      "sources": ["https://build.nvidia.com/", "https://docs.api.nvidia.com/nim/docs/product"]
+    },
+    {
+      "provider": "groq",
+      "rule": { "kind": "listed", "modelsDevProvider": "groq", "families": ["gpt-oss", "qwen"], "ids": [] },
+      "requestsPerDay": null,
+      "allowance": "Free daily allowance, no card. Groq shows your exact limits in its console.",
+      "terms": [],
+      "sources": ["https://console.groq.com/docs/rate-limits", "https://console.groq.com/docs/billing-faqs"]
+    },
+    {
+      "provider": "zai",
+      "rule": { "kind": "zero_cost", "modelsDevProvider": "zai" },
+      "requestsPerDay": null,
+      "allowance": "Free GLM Flash models. No limits published.",
+      "terms": [],
+      "sources": ["https://docs.z.ai/guides/overview/pricing"]
+    },
+    {
+      "provider": "openrouter",
+      "rule": { "kind": "openrouter_free" },
+      "requestsPerDay": 50,
+      "allowance": "50 requests a day, or 1,000 a day after a one-off $10 top-up.",
+      "terms": [],
+      "sources": ["https://openrouter.ai/docs/api-reference/limits", "https://openrouter.ai/docs/faq"]
+    }
+  ],
+  "noFreeApi": [
+    { "company": "Mistral AI", "reason": "Its free mode covers its own apps but no API use.", "source": "https://docs.mistral.ai/admin/billing-usage/usage-limits" },
+    { "company": "Hugging Face", "reason": "Free accounts get no monthly inference credits.", "source": "https://huggingface.co/docs/inference-providers/pricing" },
+    { "company": "Ollama Cloud", "reason": "Its $0 plan charges per token.", "source": "https://ollama.com/pricing" },
+    { "company": "GitHub Models", "reason": "Retired on 30 July 2026.", "source": "https://docs.github.com/en/github-models/use-github-models/prototyping-with-ai-models" },
+    { "company": "Cerebras", "reason": "A $5, 30-day trial that needs a card.", "source": "https://inference-docs.cerebras.ai/support/rate-limits" },
+    { "company": "Cloudflare Workers AI", "reason": "Free, but needs an account id beside the key, which set-up does not ask for yet.", "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/" },
+    { "company": "Cohere", "reason": "1,000 requests a month: too few for an agent.", "source": "https://docs.cohere.com/docs/rate-limits" },
+    { "company": "SambaNova", "reason": "20 requests a day: too few for an agent, and its own pages disagree.", "source": "https://docs.sambanova.ai/docs/en/models/rate-limits" }
+  ]
+}
