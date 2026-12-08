@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-06",
+  "checked": "2026-12-08",
   "offers": [
     {
       "provider": "google",
@@ -21,8 +21,8 @@
     {
       "provider": "groq",
       "rule": { "kind": "listed", "modelsDevProvider": "groq", "families": ["gpt-oss", "qwen"], "ids": [] },
-      "requestsPerDay": null,
-      "allowance": "Free daily allowance, no card. Groq shows your exact limits in its console.",
+      "requestsPerDay": 1000,
+      "allowance": "1,000 requests a day for each model, no card. Groq shows your exact limits in its console.",
       "terms": [],
       "sources": ["https://console.groq.com/docs/rate-limits", "https://console.groq.com/docs/billing-faqs"]
     },
